@@ -18,4 +18,25 @@ nameText.addEventListener("mouseleave", () => {
         backSpeed: 40,
         loop: true
     });
+    // -------- popup contact --------
+    const popup = document.getElementById("contact-popup");
+    const openBtn = document.getElementById("contact-btn");
+    const closeBtn = document.querySelector(".close-btn");
+
+    // เปิด popup
+    openBtn.addEventListener("click", () => {
+        popup.classList.add("active");
+    });
+
+    // ปิด popup ด้วยปุ่มกากบาท 
+    closeBtn.addEventListener("click",()=>{
+        popup.classList.remove("active");
+    });
+
+    // ปิด popup ถ้าคลิกข้างนอก
+    window.addEventListener("click",(e) =>{
+        if(e.target === popup) {
+            popup.classList.remove("active");
+        }
+    });
 });
