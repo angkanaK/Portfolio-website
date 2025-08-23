@@ -80,6 +80,57 @@ nav{
     text-decoration: none;
 }
 
+.hero-image{
+        width: 250px;
+        /* กำหนดขนาดรวมของโพลารอยด์ */
+        background: white;
+        /* พื้นหลังเป็นสีขาว */
+        padding: 10px 10px 40px;
+        /* เผื่อพื้นที่ด้านล่างสำหรับข้อความ */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        /* ขอบมนเล็กน้อย */
+        text-align: center;
+        margin: 20px;
+}
+
+.hero-image img{
+        width: 100%;               /* ให้รูปเต็มกรอบ */
+        height: auto;              /* รักษาสัดส่วน */
+        display: block;
+        border-radius: 4px;
+        position: relative;
+        filter:brightness(0) contrast(2);
+        opacity: 0;
+        animation: develop 4s ease-out forwards;
+}
+
+@keyframes develop {
+    0%{
+        filter:brightness(0) contrast(3);
+        opacity: 0;
+    }
+    40%{
+        filter: brightness(0.5) contrast(2);
+        opacity: 0.5;
+    }
+    70%{
+        filter: brightness(0.8) contrast(1.5);
+        opacity: 0.8;
+    }
+    100%{
+        filter: brightness(1) contrast(1);
+        opacity: 1;
+    }
+}
+
+.polaroid-cap{
+    font-size: 40px;
+    color: #333;
+    margin-top: 8px;
+    font-family: "Courier New", monospace;
+}
+
 .about-con{
     display: flex;
     padding: 2rem;
